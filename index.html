@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUVAN SAN — Director, Writer & Creative Thinker</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Juvan San's Personal Portfolio. Creative Thinker, Aspiring Movie Director & Writer, Dancer, Artist, and Editor. Currently studying at Chrysalis High (Class 9).">
+    <meta name="author" content="Juvan San">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Canvas Confetti Library for Game Win Screen -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor Overlay -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-top">
+            <span class="header-meta">VOL. 28 / ISSUE 05</span>
+            <div class="header-logo-container">
+                <h1 class="header-logo">JUVAN SAN</h1>
+            </div>
+            <span class="header-meta text-right">EST. 2011 — IN VOGUE</span>
+        </div>
+        <nav class="nav">
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link active" id="nav-hero">THE COVER</a></li>
+                <li><a href="#education" class="nav-link" id="nav-education">ACADEMICS & TALENTS</a></li>
+                <li><a href="#puzzles" class="nav-link" id="nav-puzzles">MOVIE PUZZLES</a></li>
+                <li><a href="#ambition" class="nav-link" id="nav-ambition">DIRECTOR'S CUT</a></li>
+            </ul>
+            <div class="nav-accent-bar"></div>
+        </nav>
+    </header>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section: Vogue/ASPIRE Cover -->
+        <section id="hero" class="section hero-section">
+            <div class="container hero-container">
+                <div class="hero-text-side">
+                    <div class="editorial-badge">THE EXCLUSIVE COVER STORY</div>
+                    <h2 class="hero-headline font-serif">Young. Focused.<br><span class="text-accent">Fearless.</span></h2>
+                    
+                    <p class="hero-lead">
+                        Introducing <strong>Juvan San</strong>—a Class 9 visionary studying at Chrysalis High. 
+                        A creative thinker who blends the visual artistry of editing, the rhythm of dance, 
+                        and the thrill of storytelling into a grand ambition: directing the future of Indian cinema.
+                    </p>
+
+                    <div class="bio-table">
+                        <div class="bio-row">
+                            <span class="bio-label">EDUCATION</span>
+                            <span class="bio-value">Class 9, Chrysalis High School</span>
+                        </div>
+                        <div class="bio-row">
+                            <span class="bio-label">TALENTS</span>
+                            <span class="bio-value">Art, Video Editing, Dance</span>
+                        </div>
+                        <div class="bio-row">
+                            <span class="bio-label">GENRES</span>
+                            <span class="bio-value">Thriller, Fantasy, Drama Screenwriting</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#puzzles" class="btn btn-primary">Play Movie Trivia <i class="fas fa-play"></i></a>
+                        <a href="#ambition" class="btn btn-secondary">Read Screenplay <i class="fas fa-file-alt"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-cover-side">
+                    <!-- Interactive 3D Magazine Cover -->
+                    <div class="magazine-wrapper">
+                        <div class="magazine-card" id="magazineCover">
+                            <div class="magazine-spine"></div>
+                            <img src="assets/juvan_magazine.png" alt="Juvan San - ASPIRE Magazine Cover" class="magazine-img" id="magazineImage">
+                            <div class="magazine-glare"></div>
+                            
+                            <!-- Interactive overlay text items (which glow on hover) -->
+                            <div class="cover-interactive-tag tag-top-left" data-tooltip="Juvan's current academic chapter">
+                                <span class="tag-title">CHRYSALIS HIGH</span>
+                                <span class="tag-desc">Class 9 Student Edition</span>
+                            </div>
+                            <div class="cover-interactive-tag tag-mid-left" data-tooltip="An editor at heart">
+                                <span class="tag-title">BEYOND BOUNDARIES</span>
+                                <span class="tag-desc">Editing & VFX Craft</span>
+                            </div>
+                            <div class="cover-interactive-tag tag-mid-right" data-tooltip="Passionate about storytelling">
+                                <span class="tag-title">THE WRITER'S VOICE</span>
+                                <span class="tag-desc">Thrills & Fantasies</span>
+                            </div>
+                            <div class="cover-interactive-tag tag-bottom-right" data-tooltip="Future Indian Movie Director">
+                                <span class="tag-title">THE DIRECTOR'S CUT</span>
+                                <span class="tag-desc">Aiming for 24 FPS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Magazine Interaction Controls -->
+                    <div class="cover-controls">
+                        <span class="controls-label"><i class="fas fa-sliders-h"></i> COVER EFFECTS:</span>
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="normal">Normal</button>
+                            <button class="filter-btn" data-filter="noir">Noir</button>
+                            <button class="filter-btn" data-filter="sepia">Warm Sepia</button>
+                            <button class="filter-btn" data-filter="neon">Gold Accent</button>
+                            <button class="filter-btn" data-filter="dramatic">Dramatic</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-divider-text font-serif">ASPIRE MAGAZINE — JUNE 2026 EDITION</div>
+        </section>
+
+        <!-- Section 2: Education & Creative Talents -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">SECTION 02</span>
+                    <h2 class="section-title font-serif">Academics & <span class="text-accent">Creative Talents</span></h2>
+                    <p class="section-intro">A balanced blend of schooling at Chrysalis High and an exploration of creative mediums.</p>
+                </div>
+
+                <!-- Split layout: Left: Education timeline, Right: Talents grid -->
+                <div class="edu-grid">
+                    <div class="edu-card main-school-card">
+                        <div class="school-header">
+                            <div class="school-icon-box">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <h3 class="school-title font-serif">Chrysalis High</h3>
+                                <p class="school-meta">Secondary Education • Class 9</p>
+                            </div>
+                        </div>
+                        <p class="school-description">
+                            At Chrysalis High, education isn't just about rote learning; it's a launchpad for creative thinking. 
+                            Being in Class 9, Juvan applies analytical rigor to academics while actively leveraging his problem-solving skills 
+                            to write structured screenplay scripts, direct amateur shorts, and design magazine layouts.
+                        </p>
+                        <ul class="school-bullets">
+                            <li><i class="fas fa-circle-check"></i> Advanced creative thinking application in arts</li>
+                            <li><i class="fas fa-circle-check"></i> Multimedia school project designer & coordinator</li>
+                            <li><i class="fas fa-circle-check"></i> Active participator in cultural dance and drama events</li>
+                        </ul>
+                    </div>
+
+                    <div class="talents-container">
+                        <!-- Talent 1: Art -->
+                        <div class="talent-card" id="card-art">
+                            <div class="talent-card-bg"></div>
+                            <div class="talent-icon"><i class="fas fa-palette"></i></div>
+                            <h3 class="talent-name font-serif">Fine Art & Sketching</h3>
+                            <p class="talent-desc">Visualizing worlds before putting them on screen. From storyboard layouts to character designs.</p>
+                            
+                            <!-- Interactive Drawing/Art Gallery Widget -->
+                            <div class="talent-widget art-widget">
+                                <div class="sketchbook-viewer">
+                                    <div class="sketch-slide active" data-sketch="1">
+                                        <div class="sketch-placeholder font-serif">
+                                            <i class="fas fa-pencil-ruler"></i>
+                                            <span>Storyboard Sketch #1</span>
+                                            <p>"The Haunting of Ravenwood" - Act II Scene 3</p>
+                                        </div>
+                                    </div>
+                                    <div class="sketch-slide" data-sketch="2">
+                                        <div class="sketch-placeholder font-serif">
+                                            <i class="fas fa-paint-brush"></i>
+                                            <span>Character Design #4</span>
+                                            <p>"Eldrin the Mage" - Fantasy Character Sheet</p>
+                                        </div>
+                                    </div>
+                                    <div class="sketch-slide" data-sketch="3">
+                                        <div class="sketch-placeholder font-serif">
+                                            <i class="fas fa-mountain"></i>
+                                            <span>Matte Landscape #2</span>
+                                            <p>"The Lost Kingdom of Oakhaven" - Establishing Shot</p>
+                                        </div>
+                                    </div>
+                                    <div class="sketchbook-controls">
+                                        <button class="sketch-nav-btn prev"><i class="fas fa-chevron-left"></i></button>
+                                        <span class="sketch-counter">1 / 3</span>
+                                        <button class="sketch-nav-btn next"><i class="fas fa-chevron-right"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Talent 2: Video Editing -->
+                        <div class="talent-card" id="card-editing">
+                            <div class="talent-card-bg"></div>
+                            <div class="talent-icon"><i class="fas fa-film"></i></div>
+                            <h3 class="talent-name font-serif">Video Editing & VFX</h3>
+                            <p class="talent-desc">Stitching frames together to build tension. Experienced with cuts, grading, and visual storytelling rhythm.</p>
+                            
+                            <!-- Interactive Timeline Editor Widget -->
+                            <div class="talent-widget editing-widget">
+                                <div class="timeline-editor">
+                                    <div class="timeline-monitor">
+                                        <div class="monitor-screen" id="monitorScreen">
+                                            <div class="clip-label" id="currentClipLabel">Establishing Shot (0:00)</div>
+                                            <div class="playhead-line"></div>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-tracks">
+                                        <div class="track-header">Video</div>
+                                        <div class="track-timeline">
+                                            <div class="timeline-clip clip-1 active" data-clip="Establishing Shot" data-time="0:00">Clip 1</div>
+                                            <div class="timeline-clip clip-2" data-clip="The Chase Sequence" data-time="0:04">Clip 2</div>
+                                            <div class="timeline-clip clip-3" data-clip="Plot Reveal Close-up" data-time="0:09">Clip 3</div>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-controls">
+                                        <button class="timeline-btn" id="playTimelineBtn"><i class="fas fa-play"></i> Play Timeline</button>
+                                        <span class="timeline-time" id="timelineTime">0:00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Talent 3: Dance -->
+                        <div class="talent-card" id="card-dancing">
+                            <div class="talent-card-bg"></div>
+                            <div class="talent-icon"><i class="fas fa-running"></i></div>
+                            <h3 class="talent-name font-serif">Choreography & Dance</h3>
+                            <p class="talent-desc">Expressing narrative through motion. Training in rhythmic coordination, posture, and spatial expression.</p>
+                            
+                            <!-- Interactive Dance Rhythm Widget -->
+                            <div class="talent-widget dance-widget">
+                                <div class="dance-beat-box">
+                                    <div class="dance-indicator font-serif">TAP THE BEATS TO CHOREOGRAPH</div>
+                                    <div class="beat-pads">
+                                        <button class="beat-pad" data-beat="1">POPPING</button>
+                                        <button class="beat-pad" data-beat="2">FLUIDITY</button>
+                                        <button class="beat-pad" data-beat="3">ISOLATION</button>
+                                        <button class="beat-pad" data-beat="4">FOOTWORK</button>
+                                    </div>
+                                    <div class="dance-visualizer" id="danceVisualizer">
+                                        <div class="bar"></div>
+                                        <div class="bar"></div>
+                                        <div class="bar"></div>
+                                        <div class="bar"></div>
+                                        <div class="bar"></div>
+                                        <div class="bar"></div>
+                                        <div class="bar"></div>
+                                        <div class="bar"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Indian Movie Puzzles -->
+        <section id="puzzles" class="section puzzle-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">SECTION 03</span>
+                    <h2 class="section-title font-serif">The Indian <span class="text-accent">Cinema Quest</span></h2>
+                    <p class="section-intro">Test your knowledge of the vibrant Indian film industry. Solve all three puzzles to unlock the special director's reel!</p>
+                </div>
+
+                <!-- Interactive Game Console -->
+                <div class="puzzle-console">
+                    <div class="console-header">
+                        <div class="console-tabs">
+                            <button class="console-tab active" data-puzzle="1">
+                                <span class="tab-num">01</span> EMOJI CINEMA
+                            </button>
+                            <button class="console-tab" data-puzzle="2">
+                                <span class="tab-num">02</span> DIRECTOR ANAGRAMS
+                            </button>
+                            <button class="console-tab" data-puzzle="3">
+                                <span class="tab-num">03</span> DIALOGUE MATCH
+                            </button>
+                        </div>
+                        <div class="console-score">
+                            <span class="score-label">SCORE:</span>
+                            <span class="score-value" id="gameScore">0</span>
+                            <span class="score-divider">/</span>
+                            <span class="score-max">150</span>
+                        </div>
+                    </div>
+
+                    <div class="console-body">
+                        <!-- Puzzle 1: Emoji Cinema -->
+                        <div class="puzzle-content active" id="puzzle-content-1">
+                            <div class="puzzle-card">
+                                <div class="puzzle-badge">GUESS THE INDIAN MOVIE FROM EMOJIS</div>
+                                <div class="emoji-display" id="emojiContainer">🦁👑🔥</div>
+                                <div class="puzzle-hint-box" id="p1-hint-box">
+                                    <button class="btn-hint" id="p1-hint-btn"><i class="far fa-lightbulb"></i> Need a Hint?</button>
+                                    <p class="hint-text" id="p1-hint-text">Epic action drama directed by S. S. Rajamouli.</p>
+                                </div>
+                                <div class="puzzle-input-wrapper">
+                                    <input type="text" id="p1-input" placeholder="Type movie name here..." autocomplete="off">
+                                    <button class="btn btn-primary" id="p1-submit-btn">SUBMIT</button>
+                                </div>
+                                <div class="feedback-msg" id="p1-feedback"></div>
+                                <div class="puzzle-progress-bar">
+                                    <div class="progress-fill" id="p1-progress" style="width: 33.3%;">Question 1 of 3</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Puzzle 2: Director Anagrams -->
+                        <div class="puzzle-content" id="puzzle-content-2">
+                            <div class="puzzle-card">
+                                <div class="puzzle-badge">UNSCRAMBLE THE FAMOUS INDIAN DIRECTORS</div>
+                                <div class="anagram-letters" id="anagramLetterContainer">
+                                    <span class="letter">R</span>
+                                    <span class="letter">A</span>
+                                    <span class="letter">J</span>
+                                    <span class="letter">A</span>
+                                    <span class="letter">M</span>
+                                    <span class="letter">O</span>
+                                    <span class="letter">U</span>
+                                    <span class="letter">L</span>
+                                    <span class="letter">I</span>
+                                </div>
+                                <div class="anagram-scrambled" id="anagramScrambledText">Scrambled: "AJAMLUROI"</div>
+                                <div class="puzzle-hint-box" id="p2-hint-box">
+                                    <button class="btn-hint" id="p2-hint-btn"><i class="far fa-lightbulb"></i> Need a Hint?</button>
+                                    <p class="hint-text" id="p2-hint-text">He directed the Baahubali franchise and RRR.</p>
+                                </div>
+                                <div class="puzzle-input-wrapper">
+                                    <input type="text" id="p2-input" placeholder="Type director name here..." autocomplete="off">
+                                    <button class="btn btn-primary" id="p2-submit-btn">SUBMIT</button>
+                                </div>
+                                <div class="feedback-msg" id="p2-feedback"></div>
+                                <div class="puzzle-progress-bar">
+                                    <div class="progress-fill" id="p2-progress" style="width: 33.3%;">Question 1 of 3</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Puzzle 3: Dialogue Match -->
+                        <div class="puzzle-content" id="puzzle-content-3">
+                            <div class="puzzle-card">
+                                <div class="puzzle-badge">MATCH DIALOGUE TO THE CORRECT MOVIE</div>
+                                <div class="dialogue-quote" id="dialogueText">"Mogambo khush hua!"</div>
+                                
+                                <div class="dialogue-options" id="dialogueOptionsContainer">
+                                    <button class="option-btn" data-option="1">Sholay</button>
+                                    <button class="option-btn" data-option="2">Mr. India</button>
+                                    <button class="option-btn" data-option="3">Don</button>
+                                    <button class="option-btn" data-option="4">Deewaar</button>
+                                </div>
+
+                                <div class="puzzle-hint-box" id="p3-hint-box">
+                                    <button class="btn-hint" id="p3-hint-btn"><i class="far fa-lightbulb"></i> Need a Hint?</button>
+                                    <p class="hint-text" id="p3-hint-text">Features Anil Kapoor as an invisible hero and Amrish Puri as Mogambo.</p>
+                                </div>
+
+                                <div class="feedback-msg" id="p3-feedback"></div>
+                                <div class="puzzle-progress-bar">
+                                    <div class="progress-fill" id="p3-progress" style="width: 33.3%;">Question 1 of 3</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Victory Overlay -->
+                        <div class="victory-screen" id="victoryScreen">
+                            <div class="victory-box">
+                                <div class="victory-icon"><i class="fas fa-trophy"></i></div>
+                                <h3 class="victory-title font-serif">Cinema Master Unlocked!</h3>
+                                <p class="victory-desc">You scored <strong id="finalScore">150</strong> points and proved your credentials in Indian Cinema! As a reward, here is a sneak peek into the aspiring director's concept board.</p>
+                                <button class="btn btn-primary" id="btn-unlock-ambition">GO TO DIRECTOR'S CUT <i class="fas fa-arrow-right"></i></button>
+                                <button class="btn btn-secondary" id="btn-reset-puzzle">PLAY AGAIN <i class="fas fa-redo"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Ambition & Screenplay Showcase -->
+        <section id="ambition" class="section ambition-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">SECTION 04</span>
+                    <h2 class="section-title font-serif">The <span class="text-accent">Director's Cut</span></h2>
+                    <p class="section-intro">Behind the scenes with Juvan San. Exploring his screenplay concepts, storytelling genres, and long-term ambitions.</p>
+                </div>
+
+                <div class="ambition-grid">
+                    <!-- Left: Screenplay formatting card of his dream -->
+                    <div class="screenplay-container">
+                        <div class="screenplay-paper">
+                            <div class="screenplay-header">
+                                <span>SCENE: THE FUTURE DIRECTORS DESK</span>
+                                <span>P. 01</span>
+                            </div>
+                            <hr class="screenplay-line">
+                            
+                            <div class="screenplay-body font-mono">
+                                <div class="scene-heading">INT. CHRYSALIS HIGH CLASSROOM - DAY</div>
+                                
+                                <p class="scene-action">
+                                    JUVAN SAN (14) sits near the window, his notebook filled with sketching storyboards of complex camera pans. 
+                                    He is editing a video clip on a tablet while tapping his foot to a dance rhythm.
+                                </p>
+                                
+                                <div class="character-name">JUVAN</div>
+                                <div class="character-dialogue">
+                                    Cinema is more than visuals. It's dance, it's rhythm, it's writing. 
+                                    Every frame is a word in a sentence that builds suspense.
+                                </div>
+
+                                <div class="scene-heading">EXT. CINEMA THEATER - 10 YEARS LATER</div>
+                                
+                                <p class="scene-action">
+                                    A massive crowd gathers outside. The marquee board glows: 
+                                    "A FILM BY JUVAN SAN". The genre is a hybrid of thriller and mind-bending fantasy.
+                                </p>
+
+                                <div class="character-name">ANNOUNCER (O.S.)</div>
+                                <div class="character-dialogue">
+                                    Ladies and gentlemen, prepare to enter the fantasy.
+                                </div>
+
+                                <div class="fade-to">FADE OUT.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Storyboard notebooks (Thriller vs Fantasy story typewriter) -->
+                    <div class="storyteller-box">
+                        <div class="storyteller-header">
+                            <h3 class="story-box-title font-serif">Written Works & Concepts</h3>
+                            <p class="story-box-subtitle">Select a manuscript folder below to read Juvan's thriller and fantasy concepts:</p>
+                        </div>
+                        
+                        <div class="manuscript-tabs">
+                            <button class="manuscript-tab active" data-genre="thriller">
+                                <i class="fas fa-skull-crossbones"></i> THRILLER PLOTS
+                            </button>
+                            <button class="manuscript-tab" data-genre="fantasy">
+                                <i class="fas fa-wand-sparkles"></i> FANTASY LANDS
+                            </button>
+                        </div>
+
+                        <div class="manuscript-content">
+                            <div class="typewriter-container">
+                                <div class="paper-page">
+                                    <div class="typewriter-text" id="typewriterText">
+                                        <!-- Will be dynamically populated via Javascript -->
+                                    </div>
+                                    <span class="typewriter-cursor">|</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="story-stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-num">2</div>
+                                <div class="stat-lbl">Manuscripts Active</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-num">24</div>
+                                <div class="stat-lbl">Fps Choreography</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-num">9</div>
+                                <div class="stat-lbl">Chrysalis High Grade</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-left">
+                <div class="footer-logo font-serif">JUVAN SAN</div>
+                <p class="footer-tagline">Class 9 student, creative thinker, artist, editor, future movie director and screenwriter.</p>
+                <div class="social-icons">
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-right">
+                <div class="footer-links">
+                    <h4 class="footer-title font-serif">Navigation</h4>
+                    <ul>
+                        <li><a href="#hero">The Cover</a></li>
+                        <li><a href="#education">Academics & Talents</a></li>
+                        <li><a href="#puzzles">Cinema Quest</a></li>
+                        <li><a href="#ambition">Director's Cut</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Magazine style Barcode at bottom -->
+                <div class="barcode-container">
+                    <div class="barcode">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <span class="barcode-num">9 772814 597801 05</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>&copy; 2026 JUVAN SAN. ALL RIGHTS RESERVED. STYLED IN VOGUE INDIA STYLE.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
